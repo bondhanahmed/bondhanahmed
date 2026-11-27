@@ -1,10 +1,10 @@
-# Hi there, I'm Bondhan 🌸
+# Hi, I'm Bondhan 🌸
 
-### Final-year Computer Science Student · Based in London · Open to Work
+### Computer Science Graduate · Based in London · Open to Work
 
-I just completed my final year of a BSc Computer Science degree at Queen Mary University of London. I enjoy building software and experimenting with new tools and technologies, with an interest in data, UI/UX design, testing, and applications of AI. Feel free to send me a message on linkedin or email :)
+I'm a first class Compsci grad from Queen Mary University of London. I enjoy building software and experimenting with new tools and technologies, with an interest in game design/development, UI/UX design, testing, and exploring applications of AI. Feel free to send me a message on linkedin or email :)
 
-📫 [ahmedbondhan4@gmail.com](mailto:ahmedbondhan4@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/bondhan-ahmed-5bb2861b2/)
+📫 [ahmedbondhan4@gmail.com](mailto:ahmedbondhan4@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/bondhan-ahmed/)
 
 ---
 
