@@ -4,7 +4,7 @@
 
 I'm a first class Compsci grad from Queen Mary University of London. I enjoy building software and experimenting with new tools and technologies, with an interest in game design/development, UI/UX design, testing, and exploring applications of AI. Feel free to send me a message on linkedin or email :)
 
-📫 [ahmedbondhan4@gmail.com](mailto:ahmedbondhan4@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/bondhan-ahmed/)
+📫 [Gmail](mailto:ahmedbondhan4@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/bondhan-ahmed/)
 
 ---
 
